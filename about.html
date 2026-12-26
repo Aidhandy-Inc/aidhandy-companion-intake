@@ -1,140 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>About AidHandy — Travel Companions on Your Flight</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="AidHandy is a proudly U.S.-owned travel platform that matches travelers who would like a little help with friendly, verified companions already booked on the same flight." />
-  <link rel="canonical" href="https://www.aidhandy.com/about.html" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root { --blue:#0A4D68; --blue-mid:#0C6B8C; --gold:#D4AF37; --gold-light:#F0C040; --text:#0A1929; --text-lt:#475569; --border:#D8E6EF; --bg:#F0F6FA; }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family:'Schibsted Grotesk', system-ui, sans-serif; color:var(--text); background:var(--bg); line-height:1.7; -webkit-font-smoothing:antialiased; }
-    .about-hero { background: linear-gradient(145deg, #0A2E42 0%, #0A4D68 60%, #0C6B8C 100%); color:#fff; padding: 72px 24px 64px; text-align:center; }
-    .about-hero .badges { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-bottom:22px; }
-    .badge { font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:8px 16px; border-radius:999px; background:rgba(255,255,255,.95); color:var(--blue); }
-    .badge.gold { background:linear-gradient(135deg,var(--gold),var(--gold-light)); color:var(--text); }
-    .about-hero h1 { font-family:'Zodiak', Georgia, serif; font-size:clamp(34px,5vw,54px); line-height:1.1; letter-spacing:-.03em; margin:0 0 18px; color:#fff !important; border:0 !important; }
-    .about-hero h1 span { background:linear-gradient(90deg,#A8E6F0,#E8C547); -webkit-background-clip:text; background-clip:text; color:transparent; }
-    .about-hero p { max-width:680px; margin:0 auto; font-size:18px; color:rgba(255,255,255,.88); }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 56px 24px 24px; }
-    .block { background:#fff; border:1px solid var(--border); border-radius:20px; padding:34px 36px; margin-bottom:22px; box-shadow:0 2px 8px rgba(10,77,104,.06); }
-    .label { display:inline-block; font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--text); padding:7px 18px; border-radius:999px; background:linear-gradient(135deg,var(--gold),var(--gold-light)); margin-bottom:14px; }
-    .block h2 { font-family:'Zodiak', Georgia, serif; font-size:28px; letter-spacing:-.02em; margin:0 0 12px; color:var(--text); }
-    .block p { color:var(--text-lt); font-size:16.5px; margin:0 0 12px; }
-    .block ul { margin:6px 0 0; padding:0; list-style:none; }
-    .block li { position:relative; padding:7px 0 7px 32px; color:var(--text-lt); font-size:16px; }
-    .block li::before { content:''; position:absolute; left:0; top:13px; width:18px; height:18px; border-radius:50%; background:linear-gradient(135deg,var(--gold),var(--gold-light)); }
-    .block li strong { color:var(--text); }
-    .note { margin-top:16px; padding:14px 18px; border-radius:12px; background:#FFF9EE; border:1px solid rgba(212,175,55,.35); color:var(--text-lt); font-size:15px; }
-    .values { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:16px; }
-    .value { background:var(--bg); border-radius:14px; padding:20px; }
-    .value h3 { font-family:'Zodiak', Georgia, serif; font-size:19px; margin:0 0 6px; color:var(--blue); }
-    .value p { font-size:15px; margin:0; }
-    .cta { text-align:center; background:linear-gradient(135deg,var(--blue),var(--blue-mid)); color:#fff; border-radius:20px; padding:44px 24px; margin:8px 0 24px; }
-    .cta h2 { font-family:'Zodiak', Georgia, serif; font-size:30px; margin:0 0 10px; color:#fff; }
-    .cta p { color:rgba(255,255,255,.85); margin:0 0 24px; }
-    .cta a { display:inline-block; background:linear-gradient(135deg,var(--gold),var(--gold-light)); color:var(--text); font-weight:800; font-size:17px; padding:16px 34px; border-radius:12px; text-decoration:none; box-shadow:0 6px 24px rgba(212,175,55,.5); }
-    @media (max-width:760px) { .values { grid-template-columns:1fr; } .block { padding:26px 22px; } .about-hero { padding:52px 20px 44px; } }
-  </style>
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <!-- AidHandy shared header/footer -->
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,700,800&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<style>
-  body { margin: 0; }
-  .ah-hdr { background: rgba(255,255,255,.95); border-bottom: 1px solid #D8E6EF; position: sticky; top: 0; z-index: 200; backdrop-filter: blur(16px); }
-  .ah-hdr-in { max-width: 1120px; margin: 0 auto; padding: 0 24px; height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .ah-brand { display: flex; align-items: center; gap: 10px; text-decoration: none !important; }
-  .ah-brand img { width: 38px; height: 38px; border-radius: 9px; }
-  .ah-brand span { font-family: 'Zodiak', Georgia, serif; font-weight: 800; font-size: 34px; letter-spacing: -.03em; color: #2d2d2d; }
-  .ah-brand span b { color: #5ba8d4; font-weight: 800; }
-  .ah-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-  .ah-nav a { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #475569; text-decoration: none !important; font-weight: 500; font-size: 14px; padding: 8px 14px; border-radius: 10px; }
-  .ah-nav a:hover { background: #EBF4F9; color: #0A4D68; }
-  .ah-nav a.ah-cta { background: linear-gradient(135deg,#D4AF37 0%,#F0C040 50%,#D4AF37 100%); color: #0A1929; font-weight: 700; padding: 10px 20px; box-shadow: 0 4px 16px rgba(212,175,55,.45); margin-left: 6px; }
-  .ah-nav a.ah-cta:hover { background: linear-gradient(135deg,#E8C547,#F5D060); color: #0A1929; }
-  .ah-ftr { background: #0A1929; color: rgba(255,255,255,.6); margin-top: 56px; padding: 40px 24px 28px; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 14px; }
-  .ah-ftr-in { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
-  .ah-ftr .ah-fb { font-family: 'Zodiak', Georgia, serif; font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 6px; }
-  .ah-ftr a { color: rgba(255,255,255,.7) !important; text-decoration: none !important; margin-right: 18px; line-height: 2.2; }
-  .ah-ftr a:hover { color: #E8C547 !important; }
-  /* bring page headings into the brand palette */
-  main h1, .wrap > h1, body > h1 { color: #0A4D68 !important; border-bottom-color: #D4AF37 !important; }
-  @media (max-width: 760px) {
-    .ah-hdr-in { height: auto; padding: 10px 16px; flex-direction: column; gap: 6px; }
-    .ah-brand span { font-size: 28px; }
-    .ah-nav { justify-content: center; }
-    .ah-nav a { font-size: 13px; padding: 6px 10px; }
-  }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About AidHandy</title>
+<meta name="description" content="AidHandy is a U.S. travel platform that matches travelers with friendly, verified companions on the same flight.">
+<meta name="theme-color" content="#5ba8d4">
+<link rel="canonical" href="https://www.aidhandy.com/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AidHandy">
+<meta property="og:url" content="https://www.aidhandy.com/about.html">
+<meta property="og:title" content="About AidHandy">
+<meta property="og:description" content="AidHandy is a U.S. travel platform that matches travelers with friendly, verified companions on the same flight.">
+<meta property="og:image" content="https://www.aidhandy.com/images/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Nunito:wght@800&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<div class="ah-hdr"><div class="ah-hdr-in">
-  <a class="ah-brand" href="/"><img src="/apple-touch-icon.png" alt="" /><span>Aid<b>H</b>andy</span></a>
-  <nav class="ah-nav">
-    <a href="/">Home</a><a href="/about.html">About</a><a href="/contact.html">Contact</a>
-    <a class="ah-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSerohAoLwb57SUB79ycG0EbS4UUCNJir9_AtAXQHS7CXsSkog/viewform" target="_blank" rel="noopener noreferrer">Apply as Companion</a>
-  </nav>
-</div></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="/"><img src="/assets/logo.png" width="414" height="220" alt="AidHandy"></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="/travelers.html">For travelers</a><a href="/companions.html">For companions</a><a href="/safety.html">Safety</a><a href="/faq.html">FAQ</a><a href="/about.html" aria-current="page">About</a><a href="/contact.html">Contact</a><a href="/es.html" lang="es" hreflang="es">Español</a><a class="btn" href="/companions.html#apply">Apply as a companion</a></nav>
+</div></header>
+<main id="main">
 
-<section class="about-hero">
-  <div class="badges"><span class="badge">Recruiting across the U.S.</span><span class="badge gold">★ Proudly U.S.-owned</span></div>
-  <h1>About <span>AidHandy</span></h1>
-  <p>AidHandy is a U.S. travel platform that matches travelers who would like a little help with friendly, verified companions who are already booked on the same flight.</p>
-</section>
-
-<main class="wrap">
-  <div class="block">
-    <div class="label">Why we exist</div>
-    <h2>Flying can be stressful. Nobody should have to do it alone.</h2>
-    <p>Busy terminals, gate changes and crowded boarding lines can be overwhelming, especially for older adults, first-time flyers and people traveling alone. Many of them don't need medical help. They need a calm, friendly person beside them.</p>
-    <p>At the same time, thousands of people fly every week for work or family. AidHandy connects the two: a traveler gets reassurance, and a companion earns on a flight they were already taking.</p>
-  </div>
-
-  <div class="block">
-    <div class="label">What companions do</div>
-    <h2>Support from the gate to the seat</h2>
-    <ul>
-          <li><strong>Finding the gate</strong> and keeping track of gate changes</li>
-          <li><strong>Getting through boarding</strong> and settling in on board</li>
-          <li><strong>Friendly, respectful company</strong> during the trip</li>
-          <li><strong>Optional extras</strong>, such as an airport escort or help at arrival and baggage claim</li>
-    </ul>
-    <div class="note"><strong>Important:</strong> all AidHandy support is non-medical. Companions don't provide medical care or hands-on personal care.</div>
-  </div>
-
-  <div class="block">
-    <div class="label">Where we're headed</div>
-    <h2>Launching Spring 2027 at major U.S. airports</h2>
-    <p>We're recruiting companions nationwide now, so that when we launch, travelers can be matched on as many routes as possible. Companions who apply early are reviewed and onboarded first.</p>
-  </div>
-
-  <div class="block">
-    <div class="label">Our values</div>
-    <h2>What guides us</h2>
-    <div class="values">
-      <div class="value"><h3>Dignity</h3><p>Travelers stay independent and in control of their journey. Companions support, they don't take over.</p></div>
-      <div class="value"><h3>Trust</h3><p>Every companion completes identity verification, a background check and onboarding before their first trip.</p></div>
-      <div class="value"><h3>Privacy</h3><p>No medical services or sensitive health data are involved in what we do.</p></div>
-    </div>
-  </div>
-
-  <div class="cta">
-    <h2>Already flying? Become a companion.</h2>
-    <p>It takes about 2 minutes, it's free, and there's no commitment.</p>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSerohAoLwb57SUB79ycG0EbS4UUCNJir9_AtAXQHS7CXsSkog/viewform" target="_blank" rel="noopener noreferrer">✦ Apply as a Companion — Free</a>
-  </div>
+<section class="hero"><div class="in"><div><h1>Nobody should have to face flying alone</h1><p class="lead">AidHandy is a proudly U.S.-owned travel platform that matches travelers who would like a little help with friendly, verified companions already booked on the same flight.</p></div><div class="win"><img src="/assets/family.webp" width="1024" height="1024" alt="A companion walks through the terminal with a mother and her two children"></div></div></section>
+<section class="band"><div class="in two" style="align-items:start"><h2>Why we exist</h2><div class="stack"><p class="lead">Busy terminals, gate changes and crowded boarding lines can be overwhelming, especially for older adults, first-time flyers and people traveling alone. Many of them don’t need medical help. They need a calm, friendly person beside them.</p><p>At the same time, thousands of people fly every week for work or family. AidHandy connects the two: a traveler gets reassurance, and a companion earns on a flight they were already taking.</p></div></div></section>
+<section class="band pale"><div class="in"><h2>What guides us</h2><div class="facts"><div><h3>Dignity</h3><p>Travelers stay independent and in control of their journey. Companions support, they don’t take over.</p></div><div><h3>Trust</h3><p>Every companion completes identity verification, a background check and onboarding before their first trip.</p></div><div><h3>Privacy</h3><p>No medical services or sensitive health data are involved in what we do.</p></div></div></div></section>
+<section class="band deep"><div class="in two"><div class="stack"><h2>Launching Spring 2027</h2><p class="lead">We’re recruiting companions nationwide now, so travelers can be matched on as many routes as possible when we open at major U.S. airports.</p></div><div><a class="btn" href="/companions.html#apply">Apply as a companion</a></div></div></section>
 </main>
-<footer class="ah-ftr"><div class="ah-ftr-in">
-  <div><div class="ah-fb">AidHandy</div>&copy; <span class="ah-yr">2026</span> AidHandy Inc. All rights reserved.</div>
-  <div><a href="/about.html">About Us</a><a href="/contact.html">Contact</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/messaging-terms.html">Messaging Terms</a></div>
+<footer class="foot"><div class="in"><div>
+<div><div class="name">Aid<i>H</i>andy</div><p>Friendly, verified companions for travelers on the same flight.</p></div>
+<div><b>AidHandy</b><ul><li><a href="/travelers.html">For travelers</a></li><li><a href="/companions.html">For companions</a></li><li><a href="/safety.html">Safety</a></li><li><a href="/about.html">About</a></li></ul></div>
+<div><b>Help</b><ul><li><a href="/faq.html">FAQ</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/data-deletion.html">Delete your account</a></li></ul></div>
+<div><b>Legal</b><ul><li><a href="/privacy-policy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of service</a></li><li><a href="/cookie-policy.html">Cookie policy</a></li><li><a href="/messaging-terms.html">Messaging terms</a></li></ul></div>
+</div>
+<p class="fine">© <span class="yr">2026</span> AidHandy Inc. All rights reserved. <a href="https://www.facebook.com/profile.php?id=61580525173677" rel="noopener">Facebook</a></p>
 </div></footer>
-<script>document.querySelectorAll('.ah-yr').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script src="/assets/site.js"></script>
 </body>
 </html>
