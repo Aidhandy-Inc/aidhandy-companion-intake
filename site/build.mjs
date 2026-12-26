@@ -4,10 +4,10 @@ import { pages } from './pages.mjs';
 
 const root = new URL('../', import.meta.url);
 const base = 'https://www.aidhandy.com/';
-const APPLY = 'companions.html#apply';
+const APPLY = '#apply';
 const nav = {
-  en: [['travelers.html', 'For travelers'], ['companions.html', 'For companions'], ['safety.html', 'Safety'], ['faq.html', 'FAQ'], ['about.html', 'About'], ['contact.html', 'Contact'], ['es.html', 'Español']],
-  es: [['es.html#viajeros', 'Para viajeros'], ['es.html#acompanantes', 'Para acompañantes'], ['es.html#preguntas', 'Preguntas'], ['contact.html', 'Contacto'], ['index.html', 'English']],
+  en: [['#how', 'How it works'], ['travelers.html', 'For travelers'], ['safety.html', 'Safety'], ['faq.html', 'FAQ'], ['about.html', 'About'], ['contact.html', 'Contact'], ['es.html', 'Español']],
+  es: [['es.html#como', 'Cómo funciona'], ['es.html#viajeros', 'Para viajeros'], ['es.html#preguntas', 'Preguntas'], ['contact.html', 'Contacto'], ['index.html', 'English']],
 };
 const t = {
   en: { menu: 'Menu', skip: 'Skip to content', apply: 'Apply as a companion', tag: 'Friendly, verified companions for travelers on the same flight.', co: 'AidHandy', help: 'Help', legal: 'Legal', rights: 'All rights reserved.', cookie: 'We use cookies to measure visits to this site and our ads.', more: 'Cookie policy', yes: 'Accept', no: 'Decline' },
